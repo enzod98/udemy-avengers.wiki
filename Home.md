@@ -3,4 +3,4 @@
 Hola Wiki!
 
 
-### Para mayor información escríbanme aquí
+### Para mayor información [Escríbame aquí](Contact)
